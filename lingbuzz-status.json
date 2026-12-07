@@ -1,5 +1,1 @@
-{
- "down_since": "2026-12-07T01:03:42+00:00",
- "alerts": 1,
- "problem": "LingBuzz did not respond (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>)"
-}
+{}
